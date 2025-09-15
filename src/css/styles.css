@@ -1,0 +1,61 @@
+/* Reset simples */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height:100%; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:#222; background:#f6f7fb; }
+
+/* Container */
+.container { width: min(1100px, 92%); margin: 0 auto; }
+
+/* Header */
+.site-header { background: #fff; border-bottom: 1px solid #e6e9ef; position: sticky; top: 0; z-index: 50; }
+.header-inner { display:flex; align-items:center; justify-content:space-between; padding: .75rem 0; }
+.brand { display:flex; align-items:center; gap:.5rem; text-decoration:none; color:inherit; }
+.logo { width:40px; height:40px; object-fit:cover; border-radius:6px; }
+
+/* Nav */
+.main-nav { position: relative; }
+.nav-list { list-style:none; display:flex; gap:1rem; align-items:center; }
+.nav-list a { text-decoration:none; padding:.45rem .75rem; border-radius:6px; color:#333; }
+.nav-toggle { display:none; background:none; border:0; font-size:1.25rem; }
+
+/* Hero */
+.hero { display:flex; gap:2rem; align-items:center; padding:2.5rem 0; }
+.hero-text h1 { font-size:clamp(1.6rem, 3.5vw, 2.4rem); margin-bottom:.5rem; }
+.hero-text p { margin-bottom:1rem; color:#555; }
+.hero-image img { max-width:380px; border-radius:10px; }
+
+/* Features */
+.features { display:flex; gap:1rem; margin-bottom:2rem; }
+.feature-card { background:#fff; padding:1rem; border-radius:10px; flex:1; box-shadow: 0 6px 18px rgba(22,32,63,0.04); }
+
+/* Cards & Auth */
+.card { background:#fff; padding:1.25rem; border-radius:10px; box-shadow:0 10px 30px rgba(22,32,63,0.05); }
+.auth-card { max-width:420px; margin:2rem auto; }
+label { display:block; margin-top:.75rem; font-size:.9rem; color:#333; }
+input, select, textarea { width:100%; padding:.6rem; margin-top:.25rem; border:1px solid #e4e7ef; border-radius:8px; font-size:1rem; }
+
+/* Buttons */
+.btn { display:inline-block; padding:.6rem 1rem; border-radius:8px; text-decoration:none; cursor:pointer; border:1px solid transparent; }
+.btn-primary { background:#081a4a; color:white; }
+.btn-ghost { background:transparent; border-color:#d6dbe8; }
+
+/* Services grid */
+.services-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:1rem; margin-top:1rem; }
+.service-card { background:#fff; padding:1rem; border-radius:8px; display:flex; flex-direction:column; gap:.5rem; }
+
+/* Appointments */
+.appointments-list { display:flex; flex-direction:column; gap:1rem; margin:1rem 0; }
+
+/* Footer */
+.site-footer { background:#fff; border-top:1px solid #e6e9ef; margin-top:2rem; padding:.75rem 0; }
+.footer-inner { display:flex; justify-content:space-between; align-items:center; }
+
+/* Responsive */
+@media (max-width: 780px) {
+  .hero { flex-direction:column-reverse; text-align:center; }
+  .nav-list { display:none; position:absolute; right:0; background:#fff; top:100%; box-shadow:0 6px 18px rgba(0,0,0,0.08); padding:1rem; border-radius:8px; flex-direction:column; width:200px; }
+  .nav-toggle { display:inline-block; }
+  .nav-list.show { display:flex; }
+  .features { flex-direction:column; }
+}
+.error { color:#b00020; font-size:.875rem; margin-top:.25rem; display:block; }
+.muted { color:#666; margin-top:.5rem; }

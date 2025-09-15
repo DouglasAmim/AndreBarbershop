@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>André Barbershop — Início</title>
+  <link rel="icon" href="/public/assets/favicon.ico">
+  <link rel="stylesheet" href="/src/css/styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/public/assets/logo.png" alt="Logo André Barbershop" class="logo" />
+        <span>André Barbershop</span>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Menu principal">
+        <button id="navToggle" aria-expanded="false" aria-controls="mainMenu" class="nav-toggle">☰</button>
+        <ul id="mainMenu" class="nav-list">
+          <li><a href="/services.html">Serviços</a></li>
+          <li><a href="/myappointments.html">Meus Agendamentos</a></li>
+          <li><a href="/dashboard.html">Profissionais</a></li>
+          <li><a href="/login.html" class="btn btn-primary">Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main" role="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Agende seu corte com facilidade</h1>
+        <p>Agendamento online para André Barbershop — rápido, simples e direto.</p>
+        <a class="btn btn-primary" href="/services.html">Ver Serviços</a>
+      </div>
+      <div class="hero-image" aria-hidden="true">
+        <img src="/src/images/placeholder-service.jpg" alt="">
+      </div>
+    </section>
+
+    <section class="features">
+      <article class="feature-card" aria-labelledby="f1">
+        <h3 id="f1">Agendamento 24/7</h3>
+        <p>Marque seu horário quando quiser, sem ligações.</p>
+      </article>
+      <article class="feature-card" aria-labelledby="f2">
+        <h3 id="f2">Profissionais Qualificados</h3>
+        <p>Escolha o barbeiro que prefere.</p>
+      </article>
+      <article class="feature-card" aria-labelledby="f3">
+        <h3 id="f3">Lembretes</h3>
+        <p>Notificações para você não perder seu horário.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> André Barbershop — Mossoró / RN</p>
+      <nav aria-label="Rodapé">
+        <a href="/privacy.html">Privacidade</a>
+        <a href="/contact.html">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/src/js/app.js"></script>
+</body>
+</html>

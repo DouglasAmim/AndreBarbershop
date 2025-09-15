@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cadastro — André Barbershop</title>
+  <link rel="stylesheet" href="/src/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">André Barbershop</a>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="/">Início</a></li>
+          <li><a href="/login.html">Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card auth-card" aria-labelledby="regTitle">
+      <h2 id="regTitle">Criar Conta</h2>
+      <form id="registerForm" novalidate>
+        <label for="name">Nome completo</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="emailReg">E-mail</label>
+        <input id="emailReg" name="email" type="email" required />
+
+        <label for="phone">Telefone</label>
+        <input id="phone" name="phone" type="tel" inputmode="tel" required placeholder="(99) 9 9999-9999" />
+
+        <label for="passwordReg">Senha</label>
+        <input id="passwordReg" name="password" type="password" minlength="6" required />
+
+        <button type="submit" class="btn btn-primary">Cadastrar</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="/src/js/auth.js"></script>
+</body>
+</html>
